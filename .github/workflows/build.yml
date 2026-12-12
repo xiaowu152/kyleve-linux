@@ -58,11 +58,11 @@ jobs:
       - name: build lxterm armhf static
         run: |
           set -x
+          sudo apt-get update -qq
           sudo apt-get install -y -qq gcc-arm-linux-gnueabihf
           arm-linux-gnueabihf-gcc --version | head -1
-          mkdir -p src
-          curl -fsSL -o src/lxterm.c https://aka.doubaocdn.com/s/iGjm2PA5rb
           wc -l src/lxterm.c
+          md5sum src/lxterm.c
           python3 scripts/gen_font.py kernel/drivers/video/console/font_8x16.c font8x16.c
           arm-linux-gnueabihf-gcc -O2 -static -o lxterm src/lxterm.c font8x16.c -lutil || { echo "lxterm build failed"; exit 1; }
           ls -la lxterm

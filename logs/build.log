@@ -1,1 +1,600 @@
-NO build.log
+  spa_ps->ac.set_property = spa_ac_set_property;
+                          ^
+/home/runner/work/kyleve-linux/kyleve-linux/kernel/drivers/power/spa_ps.c:362:27: warning: assignment from incompatible pointer type [enabled by default]
+  spa_ps->usb.set_property = spa_usb_set_property;
+                           ^
+  LD      drivers/power/power_supply.o
+  CC      net/sched/sch_mq.o
+  LD      drivers/power/built-in.o
+  CC      net/netfilter/nf_conntrack_ftp.o
+  CC      drivers/regulator/core.o
+  CC      drivers/pwm/kona-pwmc.o
+/home/runner/work/kyleve-linux/kyleve-linux/kernel/drivers/regulator/core.c: In function 'regulator_set_always_on':
+/home/runner/work/kyleve-linux/kyleve-linux/kernel/drivers/regulator/core.c:1625:6: warning: unused variable 'ret' [-Wunused-variable]
+  int ret = 0;
+      ^
+  LD      drivers/pwm/built-in.o
+  CC      net/sched/sch_api.o
+  CC      net/sunrpc/clnt.o
+  LD      net/netfilter/nf_conntrack_h323.o
+  CC      net/netfilter/nf_conntrack_irc.o
+  CC      net/netfilter/nf_conntrack_broadcast.o
+  CC      drivers/regulator/dummy.o
+  CC      net/sched/sch_blackhole.o
+  CC      net/sunrpc/xprt.o
+  CC      drivers/regulator/fixed-helper.o
+  CC      net/sched/cls_api.o
+  CC      drivers/regulator/of_regulator.o
+  CC      net/netfilter/nf_conntrack_netbios_ns.o
+  CC      drivers/regulator/virtual.o
+  CC      net/netfilter/nf_conntrack_pptp.o
+  CC      drivers/regulator/userspace-consumer.o
+  CC      net/sched/act_api.o
+  CC      net/sunrpc/socklib.o
+  CC      drivers/regulator/bcmpmu59xxx-regulator.o
+  CC      net/sunrpc/xprtsock.o
+  CC      net/netfilter/nf_conntrack_sane.o
+  CC      drivers/regulator/bcmpmu-rgltr-bcm59xxx.o
+  CC      net/sched/act_police.o
+  CC      net/netfilter/nf_conntrack_tftp.o
+  LD      drivers/regulator/built-in.o
+  CC      drivers/rtc/rtc-lib.o
+  CC      net/sched/act_gact.o
+  CC      drivers/rtc/hctosys.o
+  CC      drivers/rtc/class.o
+  CC      net/sched/act_mirred.o
+  CC      net/netfilter/nf_tproxy_core.o
+  CC      net/sunrpc/sched.o
+  CC      drivers/rtc/interface.o
+  CC      net/sched/sch_fifo.o
+  CC      net/netfilter/x_tables.o
+  CC      net/sched/sch_htb.o
+  CC      drivers/rtc/rtc-dev.o
+  CC      net/sunrpc/auth.o
+  CC      drivers/rtc/rtc-proc.o
+  CC      drivers/rtc/rtc-sysfs.o
+  CC      net/netfilter/xt_tcpudp.o
+  CC      drivers/rtc/rtc-bcmpmu59xxx.o
+  CC      net/sched/sch_ingress.o
+  CC      net/sunrpc/auth_null.o
+/home/runner/work/kyleve-linux/kyleve-linux/kernel/drivers/rtc/rtc-bcmpmu59xxx.c: In function 'bcmpmu_rtc_probe':
+/home/runner/work/kyleve-linux/kyleve-linux/kernel/drivers/rtc/rtc-bcmpmu59xxx.c:733:5: warning: "CONFIG_RTC_AUTO_PWRON" is not defined [-Wundef]
+ #if CONFIG_RTC_AUTO_PWRON
+     ^
+/home/runner/work/kyleve-linux/kyleve-linux/kernel/drivers/rtc/rtc-bcmpmu59xxx.c:652:6: warning: unused variable 'alarm_en' [-Wunused-variable]
+  int alarm_en = 1;
+      ^
+  CC      net/netfilter/xt_mark.o
+  LD      drivers/rtc/rtc-core.o
+  LD      drivers/rtc/built-in.o
+  CC      net/sched/cls_u32.o
+  CC      drivers/scsi/scsi.o
+  CC      net/sunrpc/auth_unix.o
+  CC      net/netfilter/xt_connmark.o
+  CC      net/netfilter/xt_CLASSIFY.o
+  CC      net/sunrpc/auth_generic.o
+  CC      net/sched/ematch.o
+  CC      net/netfilter/xt_CONNSECMARK.o
+  CC      net/netfilter/xt_NFLOG.o
+  CC      net/sunrpc/svc.o
+  CC      net/sched/em_u32.o
+  CC      drivers/scsi/hosts.o
+  CC      net/netfilter/xt_NFQUEUE.o
+  LD      net/sched/built-in.o
+  CC      drivers/scsi/scsi_ioctl.o
+  CC      net/netfilter/xt_SECMARK.o
+  CC      drivers/scsi/constants.o
+  CC      net/netfilter/xt_TPROXY.o
+  CC      drivers/sensors/sensors_core.o
+  CC      net/sunrpc/svcsock.o
+  LD      drivers/sensors/built-in.o
+  CC      net/unix/af_unix.o
+  CC      drivers/scsi/scsicam.o
+  CC      net/netfilter/xt_TCPMSS.o
+  CC      drivers/scsi/scsi_error.o
+  CC      net/netfilter/xt_TRACE.o
+  CC      net/sunrpc/svcauth.o
+  CC      net/netfilter/xt_comment.o
+  CC      net/netfilter/xt_connbytes.o
+  CC      net/sunrpc/svcauth_unix.o
+  CC      net/netfilter/xt_connlimit.o
+  CC      drivers/scsi/scsi_lib.o
+  CC      net/unix/garbage.o
+  CC      net/unix/sysctl_net_unix.o
+  CC      net/netfilter/xt_conntrack.o
+  LD      net/unix/unix.o
+  CC      net/sunrpc/addr.o
+  LD      net/unix/built-in.o
+  CC      net/wireless/core.o
+  CC      net/netfilter/xt_ecn.o
+  CC      drivers/scsi/scsi_lib_dma.o
+  CC      net/netfilter/xt_hashlimit.o
+  CC      net/sunrpc/rpcb_clnt.o
+  CC      drivers/scsi/scsi_scan.o
+  CC      net/wireless/sysfs.o
+  CC      net/netfilter/xt_helper.o
+  CC      net/wireless/radiotap.o
+  CC      net/netfilter/xt_hl.o
+  CC      net/sunrpc/timer.o
+  CC      net/netfilter/xt_iprange.o
+  CC      net/wireless/util.o
+  CC      drivers/scsi/scsi_sysfs.o
+  CC      net/sunrpc/xdr.o
+  CC      net/netfilter/xt_ipvs.o
+  CC      net/netfilter/xt_length.o
+  CC      drivers/scsi/scsi_devinfo.o
+  CC      net/sunrpc/sunrpc_syms.o
+  CC      net/wireless/reg.o
+  CC      net/netfilter/xt_limit.o
+  CC      drivers/scsi/scsi_sysctl.o
+  CC      net/netfilter/xt_mac.o
+  CC      net/sunrpc/cache.o
+  CC      drivers/scsi/scsi_proc.o
+  CC      net/netfilter/xt_multiport.o
+  CC      drivers/scsi/scsi_trace.o
+  CC      net/netfilter/xt_pkttype.o
+  CC      net/wireless/scan.o
+  CC      drivers/scsi/scsi_pm.o
+  CC      net/netfilter/xt_policy.o
+  CC      drivers/scsi/sd.o
+  CC      net/netfilter/xt_qtaguid_print.o
+  CC      net/sunrpc/rpc_pipe.o
+  CC      net/netfilter/xt_qtaguid.o
+  CC      net/wireless/nl80211.o
+  CC      net/sunrpc/svc_xprt.o
+  LD      drivers/scsi/arm/built-in.o
+  CC      drivers/scsi/st.o
+  CC      net/netfilter/xt_quota.o
+  CC      net/sunrpc/backchannel_rqst.o
+  CC      net/netfilter/xt_quota2.o
+  CC      net/netfilter/xt_socket.o
+  CC      net/sunrpc/bc_svc.o
+  CC      net/sunrpc/stats.o
+  LD      drivers/scsi/sd_mod.o
+  CC      drivers/scsi/sg.o
+In file included from /home/runner/work/kyleve-linux/kyleve-linux/kernel/include/linux/kernel.h:23:0,
+                 from /home/runner/work/kyleve-linux/kyleve-linux/kernel/include/linux/cache.h:4,
+                 from /home/runner/work/kyleve-linux/kyleve-linux/kernel/include/linux/time.h:7,
+                 from /home/runner/work/kyleve-linux/kyleve-linux/kernel/include/linux/stat.h:60,
+                 from /home/runner/work/kyleve-linux/kyleve-linux/kernel/include/linux/module.h:10,
+                 from /home/runner/work/kyleve-linux/kyleve-linux/kernel/net/netfilter/xt_socket.c:13:
+/home/runner/work/kyleve-linux/kyleve-linux/kernel/net/netfilter/xt_socket.c: In function 'xt_socket_get4_sk':
+/home/runner/work/kyleve-linux/kyleve-linux/kernel/include/linux/dynamic_debug.h:75:21: warning: 'protocol' may be used uninitialized in this function [-Wmaybe-uninitialized]
+   __dynamic_pr_debug(&descriptor, pr_fmt(fmt), \
+                     ^
+/home/runner/work/kyleve-linux/kyleve-linux/kernel/net/netfilter/xt_socket.c:113:5: note: 'protocol' was declared here
+  u8 protocol;
+     ^
+In file included from /home/runner/work/kyleve-linux/kyleve-linux/kernel/include/net/tcp.h:37:0,
+                 from /home/runner/work/kyleve-linux/kyleve-linux/kernel/net/netfilter/xt_socket.c:17:
+/home/runner/work/kyleve-linux/kyleve-linux/kernel/include/net/inet_hashtables.h:356:15: warning: 'sport' may be used uninitialized in this function [-Wmaybe-uninitialized]
+  struct sock *sk = __inet_lookup_established(net, hashinfo,
+               ^
+/home/runner/work/kyleve-linux/kyleve-linux/kernel/net/netfilter/xt_socket.c:112:16: note: 'sport' was declared here
+  __be16 dport, sport;
+                ^
+In file included from /home/runner/work/kyleve-linux/kyleve-linux/kernel/include/linux/swab.h:6:0,
+                 from /home/runner/work/kyleve-linux/kyleve-linux/kernel/include/linux/byteorder/little_endian.h:12,
+                 from /home/runner/work/kyleve-linux/kyleve-linux/kernel/arch/arm/include/asm/byteorder.h:21,
+                 from /home/runner/work/kyleve-linux/kyleve-linux/kernel/include/asm-generic/bitops/le.h:5,
+                 from /home/runner/work/kyleve-linux/kyleve-linux/kernel/arch/arm/include/asm/bitops.h:308,
+                 from /home/runner/work/kyleve-linux/kyleve-linux/kernel/include/linux/bitops.h:22,
+                 from /home/runner/work/kyleve-linux/kyleve-linux/kernel/include/linux/kernel.h:19,
+                 from /home/runner/work/kyleve-linux/kyleve-linux/kernel/include/linux/cache.h:4,
+                 from /home/runner/work/kyleve-linux/kyleve-linux/kernel/include/linux/time.h:7,
+                 from /home/runner/work/kyleve-linux/kyleve-linux/kernel/include/linux/stat.h:60,
+                 from /home/runner/work/kyleve-linux/kyleve-linux/kernel/include/linux/module.h:10,
+                 from /home/runner/work/kyleve-linux/kyleve-linux/kernel/net/netfilter/xt_socket.c:13:
+/home/runner/work/kyleve-linux/kyleve-linux/kernel/arch/arm/include/asm/swab.h:34:48: warning: 'dport' may be used uninitialized in this function [-Wmaybe-uninitialized]
+ #define __arch_swab16(x) ((__u16)__arch_swahb32(x))
+                                                ^
+/home/runner/work/kyleve-linux/kyleve-linux/kernel/net/netfilter/xt_socket.c:112:9: note: 'dport' was declared here
+  __be16 dport, sport;
+         ^
+In file included from /home/runner/work/kyleve-linux/kyleve-linux/kernel/include/linux/swab.h:6:0,
+                 from /home/runner/work/kyleve-linux/kyleve-linux/kernel/include/linux/byteorder/little_endian.h:12,
+                 from /home/runner/work/kyleve-linux/kyleve-linux/kernel/arch/arm/include/asm/byteorder.h:21,
+                 from /home/runner/work/kyleve-linux/kyleve-linux/kernel/include/asm-generic/bitops/le.h:5,
+                 from /home/runner/work/kyleve-linux/kyleve-linux/kernel/arch/arm/include/asm/bitops.h:308,
+                 from /home/runner/work/kyleve-linux/kyleve-linux/kernel/include/linux/bitops.h:22,
+                 from /home/runner/work/kyleve-linux/kyleve-linux/kernel/include/linux/kernel.h:19,
+                 from /home/runner/work/kyleve-linux/kyleve-linux/kernel/include/linux/cache.h:4,
+                 from /home/runner/work/kyleve-linux/kyleve-linux/kernel/include/linux/time.h:7,
+                 from /home/runner/work/kyleve-linux/kyleve-linux/kernel/include/linux/stat.h:60,
+                 from /home/runner/work/kyleve-linux/kyleve-linux/kernel/include/linux/module.h:10,
+                 from /home/runner/work/kyleve-linux/kyleve-linux/kernel/net/netfilter/xt_socket.c:13:
+/home/runner/work/kyleve-linux/kyleve-linux/kernel/net/netfilter/xt_socket.c: In function 'xt_socket_get6_sk':
+/home/runner/work/kyleve-linux/kyleve-linux/kernel/arch/arm/include/asm/swab.h:34:48: warning: 'sport' may be used uninitialized in this function [-Wmaybe-uninitialized]
+ #define __arch_swab16(x) ((__u16)__arch_swahb32(x))
+                                                ^
+/home/runner/work/kyleve-linux/kyleve-linux/kernel/net/netfilter/xt_socket.c:277:16: note: 'sport' was declared here
+  __be16 dport, sport;
+                ^
+In file included from /home/runner/work/kyleve-linux/kyleve-linux/kernel/include/linux/swab.h:6:0,
+                 from /home/runner/work/kyleve-linux/kyleve-linux/kernel/include/linux/byteorder/little_endian.h:12,
+                 from /home/runner/work/kyleve-linux/kyleve-linux/kernel/arch/arm/include/asm/byteorder.h:21,
+                 from /home/runner/work/kyleve-linux/kyleve-linux/kernel/include/asm-generic/bitops/le.h:5,
+                 from /home/runner/work/kyleve-linux/kyleve-linux/kernel/arch/arm/include/asm/bitops.h:308,
+                 from /home/runner/work/kyleve-linux/kyleve-linux/kernel/include/linux/bitops.h:22,
+                 from /home/runner/work/kyleve-linux/kyleve-linux/kernel/include/linux/kernel.h:19,
+                 from /home/runner/work/kyleve-linux/kyleve-linux/kernel/include/linux/cache.h:4,
+                 from /home/runner/work/kyleve-linux/kyleve-linux/kernel/include/linux/time.h:7,
+                 from /home/runner/work/kyleve-linux/kyleve-linux/kernel/include/linux/stat.h:60,
+                 from /home/runner/work/kyleve-linux/kyleve-linux/kernel/include/linux/module.h:10,
+                 from /home/runner/work/kyleve-linux/kyleve-linux/kernel/net/netfilter/xt_socket.c:13:
+/home/runner/work/kyleve-linux/kyleve-linux/kernel/arch/arm/include/asm/swab.h:34:48: warning: 'dport' may be used uninitialized in this function [-Wmaybe-uninitialized]
+ #define __arch_swab16(x) ((__u16)__arch_swahb32(x))
+                                                ^
+/home/runner/work/kyleve-linux/kyleve-linux/kernel/net/netfilter/xt_socket.c:277:9: note: 'dport' was declared here
+  __be16 dport, sport;
+         ^
+In file included from /home/runner/work/kyleve-linux/kyleve-linux/kernel/include/linux/kernel.h:23:0,
+                 from /home/runner/work/kyleve-linux/kyleve-linux/kernel/include/linux/cache.h:4,
+                 from /home/runner/work/kyleve-linux/kyleve-linux/kernel/include/linux/time.h:7,
+                 from /home/runner/work/kyleve-linux/kyleve-linux/kernel/include/linux/stat.h:60,
+                 from /home/runner/work/kyleve-linux/kyleve-linux/kernel/include/linux/module.h:10,
+                 from /home/runner/work/kyleve-linux/kyleve-linux/kernel/net/netfilter/xt_socket.c:13:
+/home/runner/work/kyleve-linux/kyleve-linux/kernel/include/linux/dynamic_debug.h:75:21: warning: 'saddr' may be used uninitialized in this function [-Wmaybe-uninitialized]
+   __dynamic_pr_debug(&descriptor, pr_fmt(fmt), \
+                     ^
+/home/runner/work/kyleve-linux/kyleve-linux/kernel/net/netfilter/xt_socket.c:276:27: note: 'saddr' was declared here
+  struct in6_addr *daddr, *saddr;
+                           ^
+In file included from /home/runner/work/kyleve-linux/kyleve-linux/kernel/include/linux/kernel.h:23:0,
+                 from /home/runner/work/kyleve-linux/kyleve-linux/kernel/include/linux/cache.h:4,
+                 from /home/runner/work/kyleve-linux/kyleve-linux/kernel/include/linux/time.h:7,
+                 from /home/runner/work/kyleve-linux/kyleve-linux/kernel/include/linux/stat.h:60,
+                 from /home/runner/work/kyleve-linux/kyleve-linux/kernel/include/linux/module.h:10,
+                 from /home/runner/work/kyleve-linux/kyleve-linux/kernel/net/netfilter/xt_socket.c:13:
+/home/runner/work/kyleve-linux/kyleve-linux/kernel/include/linux/dynamic_debug.h:75:21: warning: 'daddr' may be used uninitialized in this function [-Wmaybe-uninitialized]
+   __dynamic_pr_debug(&descriptor, pr_fmt(fmt), \
+                     ^
+/home/runner/work/kyleve-linux/kyleve-linux/kernel/net/netfilter/xt_socket.c:276:19: note: 'daddr' was declared here
+  struct in6_addr *daddr, *saddr;
+                   ^
+  CC      net/netfilter/xt_state.o
+  CC      net/sunrpc/sysctl.o
+  CC      net/netfilter/xt_statistic.o
+  CC      net/wireless/mlme.o
+  CC      net/sunrpc/auth_gss/auth_gss.o
+  CC      net/netfilter/xt_string.o
+  LD      drivers/scsi/scsi_mod.o
+  LD      drivers/scsi/built-in.o
+  CC      drivers/spi/spi.o
+  CC      net/netfilter/xt_time.o
+  CC      net/netfilter/xt_u32.o
+  CC      net/wireless/ibss.o
+  CC      net/sunrpc/auth_gss/gss_generic_token.o
+  CC      drivers/spi/spidev.o
+  CC      net/netfilter/ipvs/ip_vs_conn.o
+  CC      net/sunrpc/auth_gss/gss_mech_switch.o
+  CC      drivers/spi/spi-bitbang.o
+  CC      net/wireless/sme.o
+  CC      drivers/spi/spi-gpio.o
+  CC      net/sunrpc/auth_gss/svcauth_gss.o
+  CC      net/netfilter/ipvs/ip_vs_core.o
+  CC      drivers/spi/spi_sspi_kona.o
+  CC      net/wireless/chan.o
+  LD      drivers/spi/built-in.o
+  CC      drivers/staging/staging.o
+  CC      drivers/staging/android/binder.o
+  LD      net/sunrpc/auth_gss/auth_rpcgss.o
+  LD      net/sunrpc/auth_gss/built-in.o
+  LD      net/sunrpc/sunrpc.o
+  CC      net/wireless/ethtool.o
+  LD      net/sunrpc/built-in.o
+  CC      net/xfrm/xfrm_policy.o
+  CC      net/netfilter/ipvs/ip_vs_ctl.o
+  CC      net/wireless/mesh.o
+  CC      net/wireless/wext-compat.o
+  CC      net/netfilter/ipvs/ip_vs_sched.o
+  CC      net/xfrm/xfrm_state.o
+  CC      net/wireless/wext-sme.o
+  CC      net/wireless/lib80211.o
+  CC      net/netfilter/ipvs/ip_vs_xmit.o
+  CC      drivers/staging/android/ashmem.o
+  CC      net/wireless/wext-core.o
+  CC      drivers/staging/android/logger.o
+  CC      net/netfilter/ipvs/ip_vs_app.o
+  CC      net/wireless/wext-proc.o
+  CC      net/xfrm/xfrm_hash.o
+  CC      drivers/staging/android/persistent_ram.o
+  LD      net/wireless/cfg80211.o
+  CC      net/xfrm/xfrm_input.o
+  LD      net/wireless/built-in.o
+  CC      drivers/switch/switch_class.o
+  CC      drivers/staging/android/ram_console.o
+  CC      net/netfilter/ipvs/ip_vs_sync.o
+  CC      drivers/switch/switch_gpio.o
+  CC      drivers/staging/android/timed_output.o
+  LD      drivers/switch/built-in.o
+  CC      drivers/tty/tty_io.o
+  CC      drivers/staging/android/lowmemorykiller.o
+  CC      net/xfrm/xfrm_output.o
+  CC      net/netfilter/ipvs/ip_vs_est.o
+  CC      net/xfrm/xfrm_algo.o
+  CC      net/netfilter/ipvs/ip_vs_proto.o
+  CC      drivers/staging/android/alarm-dev.o
+  LD      drivers/staging/android/built-in.o
+  CC      drivers/staging/iio/industrialio-core.o
+  CC      net/xfrm/xfrm_sysctl.o
+  CC      drivers/tty/n_tty.o
+  CC      net/netfilter/ipvs/ip_vs_pe.o
+  CC      net/xfrm/xfrm_replay.o
+  CC      drivers/staging/iio/industrialio-event.o
+  LD      net/netfilter/ipvs/ip_vs.o
+  LD      net/netfilter/ipvs/built-in.o
+  LD      net/netfilter/netfilter.o
+  LD      net/netfilter/built-in.o
+  CC      net/sysctl_net.o
+  CC      drivers/staging/iio/inkern.o
+  CC      net/xfrm/xfrm_user.o
+  CC      drivers/tty/tty_ioctl.o
+  CC      drivers/staging/iio/industrialio-buffer.o
+  CC      net/activity_stats.o
+  CC      net/xfrm/xfrm_ipcomp.o
+  CC      drivers/tty/tty_ldisc.o
+  CC      drivers/staging/iio/industrialio-trigger.o
+  CC      drivers/staging/iio/kfifo_buf.o
+  LD      net/xfrm/built-in.o
+  CC      drivers/tty/tty_buffer.o
+  LD      net/built-in.o
+  CC      drivers/usb/core/usb.o
+  LD      drivers/staging/media/built-in.o
+  CC      drivers/usb/gadget/udc-core.o
+  LD      drivers/staging/iio/accel/built-in.o
+  LD      drivers/staging/iio/adc/built-in.o
+  LD      drivers/staging/iio/addac/built-in.o
+  LD      drivers/staging/iio/cdc/built-in.o
+  LD      drivers/staging/iio/dac/built-in.o
+  LD      drivers/staging/iio/dds/built-in.o
+  LD      drivers/staging/iio/gyro/built-in.o
+  LD      drivers/staging/iio/impedance-analyzer/built-in.o
+  LD      drivers/staging/iio/imu/built-in.o
+  LD      drivers/staging/iio/light/built-in.o
+  LD      drivers/staging/iio/magnetometer/built-in.o
+  LD      drivers/staging/iio/meter/built-in.o
+  LD      drivers/staging/iio/resolver/built-in.o
+  CC      drivers/tty/tty_port.o
+  LD      drivers/staging/iio/trigger/built-in.o
+  LD      drivers/staging/iio/industrialio.o
+  LD      drivers/staging/iio/built-in.o
+  LD      drivers/staging/serial/built-in.o
+  CC      drivers/staging/zram/zram_drv.o
+  CC      drivers/usb/core/hub.o
+  CC      drivers/usb/gadget/dwc_otg/driver/dwc_otg_driver.o
+  CC      drivers/tty/tty_mutex.o
+  CC      drivers/staging/zram/zram_sysfs.o
+  CC      drivers/usb/gadget/dwc_otg/driver/dwc_otg_attr.o
+  CC      drivers/tty/pty.o
+  LD      drivers/staging/zram/zram.o
+  LD      drivers/staging/zram/built-in.o
+  CC      drivers/staging/zsmalloc/zsmalloc-main.o
+  CC      drivers/usb/gadget/dwc_otg/driver/dwc_otg_cil.o
+  CC      drivers/tty/tty_audit.o
+  CC      drivers/tty/sysrq.o
+  LD      drivers/staging/zsmalloc/zsmalloc.o
+  LD      drivers/staging/zsmalloc/built-in.o
+  LD      drivers/staging/built-in.o
+  LD      drivers/usb/misc/built-in.o
+  CC      drivers/usb/core/hcd.o
+  CC      drivers/usb/gadget/android.o
+  LD      drivers/tty/ipwireless/built-in.o
+  CC      drivers/tty/serial/serial_core.o
+  CC      drivers/usb/core/urb.o
+  CC      drivers/usb/core/message.o
+  CC      drivers/usb/gadget/dwc_otg/driver/dwc_otg_cil_intr.o
+  CC      drivers/tty/serial/8250/8250.o
+  CC      drivers/usb/gadget/dwc_otg/driver/dwc_otg_pcd_linux.o
+  CC      drivers/usb/gadget/dwc_otg/driver/dwc_otg_pcd.o
+  CC      drivers/usb/core/driver.o
+  CC      drivers/tty/serial/8250/8250_early.o
+  CC      drivers/usb/gadget/dwc_otg/driver/dwc_otg_pcd_intr.o
+  CC      drivers/usb/core/config.o
+  CC      drivers/tty/serial/8250/8250_dw.o
+  CC      drivers/usb/core/file.o
+  CC      drivers/tty/serial/8250/8250_brcm_bt.o
+  CC      drivers/usb/gadget/dwc_otg/driver/dwc_otg_hcd.o
+  LD      drivers/tty/serial/8250/built-in.o
+  CC      drivers/usb/core/buffer.o
+  LD      drivers/tty/serial/built-in.o
+  CC      drivers/tty/vt/vt_ioctl.o
+  CC      drivers/usb/gadget/dwc_otg/driver/dwc_otg_hcd_linux.o
+  CC      drivers/usb/gadget/dwc_otg/driver/dwc_otg_hcd_intr.o
+  CC      drivers/usb/gadget/dwc_otg/driver/dwc_otg_hcd_queue.o
+  CC      drivers/usb/gadget/dwc_otg/driver/dwc_otg_hcd_ddma.o
+  CC      drivers/usb/core/sysfs.o
+  CC      drivers/usb/gadget/dwc_otg/driver/dwc_otg_adp.o
+  LD      drivers/usb/gadget/dwc_otg/driver/dwc_otg.o
+  LD      drivers/usb/gadget/dwc_otg/driver/built-in.o
+  CC      drivers/usb/gadget/dwc_otg/dwc_common_port/dwc_cc.o
+  CC      drivers/usb/core/endpoint.o
+  CC      drivers/tty/vt/vc_screen.o
+  CC      drivers/usb/gadget/dwc_otg/dwc_common_port/dwc_modpow.o
+  CC      drivers/usb/core/devio.o
+  CC      drivers/usb/gadget/dwc_otg/dwc_common_port/dwc_dh.o
+  CC      drivers/tty/vt/selection.o
+  CC      drivers/usb/gadget/dwc_otg/dwc_common_port/dwc_crypto.o
+  CC      drivers/usb/gadget/dwc_otg/dwc_common_port/dwc_notifier.o
+  CC      drivers/tty/vt/keyboard.o
+  CC      drivers/usb/gadget/dwc_otg/dwc_common_port/dwc_common_linux.o
+  CC      drivers/usb/core/notify.o
+  CC      drivers/usb/core/generic.o
+  CC      drivers/usb/core/quirks.o
+  CC      drivers/usb/gadget/dwc_otg/dwc_common_port/dwc_mem.o
+  LD      drivers/usb/gadget/dwc_otg/dwc_common_port/dwc_common_port_lib.o
+  LD      drivers/usb/gadget/dwc_otg/dwc_common_port/built-in.o
+  LD      drivers/usb/gadget/dwc_otg/built-in.o
+  CC      drivers/tty/vt/consolemap.o
+  CC      drivers/usb/gadget/multi_config.o
+  CC      drivers/usb/core/devices.o
+  LD      drivers/usb/gadget/g_android.o
+  LD      drivers/usb/gadget/built-in.o
+  CC      drivers/usb/otg/otg.o
+  CC      drivers/video/fb_notify.o
+  CC      drivers/usb/otg/bcmpmu59xxx_otg_xceiv.o
+  LD      drivers/usb/core/usbcore.o
+  LD      drivers/usb/core/built-in.o
+  CC      drivers/video/fbmem.o
+/home/runner/work/kyleve-linux/kyleve-linux/kernel/drivers/usb/otg/bcmpmu59xxx_otg_xceiv.c: In function 'bcmpmu_otg_xceiv_start':
+/home/runner/work/kyleve-linux/kyleve-linux/kernel/drivers/usb/otg/bcmpmu59xxx_otg_xceiv.c:174:3: warning: format '%x' expects argument of type 'unsigned int', but argument 4 has type 'struct regulator *' [-Wformat=]
+   printk("USBD] otg_enable=%x, regulator eanble =%x ,xceiv_data->bcm_hsotg_regulator = %x\n",xceiv_data->otg_enabled,(u32)xceiv_data->regulator_enabled,xceiv_data->bcm_hsotg_regulator);
+   ^
+  CONMK   drivers/tty/vt/consolemap_deftbl.c
+  CC      drivers/tty/vt/vt.o
+  CC      drivers/usb/otg/bcm_otg_adp.o
+  CC      drivers/watchdog/wd-tapper.o
+  LD      drivers/usb/otg/brcmpmu59xxx_otg_xceiv.o
+  LD      drivers/usb/otg/built-in.o
+  LD      drivers/usb/storage/built-in.o
+  CC      drivers/usb/usb-common.o
+  LD      drivers/usb/built-in.o
+  SHIPPED drivers/tty/vt/defkeymap.c
+  CC      drivers/video/fbmon.o
+  LD      drivers/watchdog/built-in.o
+  CC      drivers/tty/vt/consolemap_deftbl.o
+  CC      drivers/tty/vt/defkeymap.o
+  CC      drivers/video/fbcmap.o
+  CC      drivers/video/fbsysfs.o
+  CC      drivers/video/modedb.o
+  CC      drivers/video/fbcvt.o
+  CC      drivers/video/backlight/lcd.o
+  CC      drivers/video/broadcom/axipv/axipv.o
+  CC      drivers/video/broadcom/dsi/dsi.o
+  CC      drivers/video/backlight/backlight.o
+/home/runner/work/kyleve-linux/kyleve-linux/kernel/drivers/video/broadcom/dsi/dsi.c:732:1: warning: data definition has no type or storage class [enabled by default]
+ EXPORT_SYMBOL(backlight_control);
+ ^
+/home/runner/work/kyleve-linux/kyleve-linux/kernel/drivers/video/broadcom/dsi/dsi.c:732:1: warning: type defaults to 'int' in declaration of 'EXPORT_SYMBOL' [-Wimplicit-int]
+/home/runner/work/kyleve-linux/kyleve-linux/kernel/drivers/video/broadcom/dsi/dsi.c:732:1: warning: parameter names (without types) in function declaration [enabled by default]
+  LD      drivers/tty/vt/built-in.o
+  LD      drivers/tty/built-in.o
+  CC      drivers/video/broadcom/lcd/lcd_clock.o
+  LD      drivers/video/broadcom/axipv/built-in.o
+  CC      drivers/video/broadcom/lcd/hx8369_dsi.o
+  LD      drivers/video/broadcom/dsi/built-in.o
+  CC      drivers/video/console/dummycon.o
+  CC      drivers/video/backlight/generic_bl.o
+/home/runner/work/kyleve-linux/kyleve-linux/kernel/drivers/video/broadcom/lcd/hx8369_dsi.c: In function 'panel_initialize':
+/home/runner/work/kyleve-linux/kyleve-linux/kernel/drivers/video/broadcom/lcd/hx8369_dsi.c:124:6: warning: unused variable 'pPanelID' [-Wunused-variable]
+  u8 *pPanelID = gPanelID;
+      ^
+/home/runner/work/kyleve-linux/kyleve-linux/kernel/drivers/video/broadcom/lcd/hx8369_dsi.c: In function 'hx8369_dsi_early_suspend':
+/home/runner/work/kyleve-linux/kyleve-linux/kernel/drivers/video/broadcom/lcd/hx8369_dsi.c:217:7: warning: unused variable 'ret' [-Wunused-variable]
+   int ret;
+       ^
+/home/runner/work/kyleve-linux/kyleve-linux/kernel/drivers/video/broadcom/lcd/hx8369_dsi.c: In function 'hx8369_panel_probe':
+/home/runner/work/kyleve-linux/kyleve-linux/kernel/drivers/video/broadcom/lcd/hx8369_dsi.c:288:7: warning: unused variable 'n' [-Wunused-variable]
+   int n = 0;
+       ^
+  LD      drivers/video/omap2/displays/built-in.o
+  CC      drivers/video/console/fbcon.o
+  LD      drivers/video/omap2/built-in.o
+  CC      drivers/video/broadcom/pv/pv.o
+  LD      drivers/video/broadcom/lcd/built-in.o
+  CC      drivers/video/backlight/tps61158_pwm_bl.o
+  CC      drivers/video/cfbfillrect.o
+/home/runner/work/kyleve-linux/kyleve-linux/kernel/drivers/video/backlight/tps61158_pwm_bl.c:353:2: warning: initialization from incompatible pointer type [enabled by default]
+  .shutdown      = tps61158_backlight_shutdown,
+  ^
+/home/runner/work/kyleve-linux/kyleve-linux/kernel/drivers/video/backlight/tps61158_pwm_bl.c:353:2: warning: (near initialization for 'tps61158_backlight_driver.shutdown') [enabled by default]
+  LD      drivers/video/broadcom/pv/built-in.o
+  CC      drivers/video/broadcom/kona_fb.o
+  LD      drivers/video/backlight/built-in.o
+  CC      drivers/video/console/bitblit.o
+/home/runner/work/kyleve-linux/kyleve-linux/kernel/drivers/video/broadcom/kona_fb.c: In function 'get_of_data':
+/home/runner/work/kyleve-linux/kyleve-linux/kernel/drivers/video/broadcom/kona_fb.c:964:2: warning: format '%s' expects argument of type 'char *', but argument 4 has type 'int' [-Wformat=]
+  printk("%s %d: DISPDRV_NAME_SZ: %s\n", __func__, __LINE__, DISPDRV_NAME_SZ);
+  ^
+/home/runner/work/kyleve-linux/kyleve-linux/kernel/drivers/video/broadcom/kona_fb.c: At top level:
+/home/runner/work/kyleve-linux/kyleve-linux/kernel/drivers/video/broadcom/kona_fb.c:1334:1: warning: function declaration isn't a prototype [-Wstrict-prototypes]
+ extern void free_bootloader_fb();
+ ^
+/home/runner/work/kyleve-linux/kyleve-linux/kernel/drivers/video/broadcom/kona_fb.c: In function 'kona_fb_probe':
+/home/runner/work/kyleve-linux/kyleve-linux/kernel/drivers/video/broadcom/kona_fb.c:1603:3: warning: passing argument 1 of 'sec_getlog_supply_fbinfo' makes pointer from integer without a cast [enabled by default]
+   fb->fb.var.xres, fb->fb.var.yres, fb->fb.var.bits_per_pixel,2);
+   ^
+In file included from /home/runner/work/kyleve-linux/kyleve-linux/kernel/drivers/video/broadcom/kona_fb.c:86:0:
+/home/runner/work/kyleve-linux/kyleve-linux/kernel/arch/arm/mach-hawaii/include/mach/sec_debug.h:36:13: note: expected 'void *' but argument is of type 'long unsigned int'
+ extern void sec_getlog_supply_fbinfo(void *p_fb, u32 res_x, u32 res_y, u32 bpp,
+             ^
+  CC      drivers/video/console/fonts.o
+  CC      drivers/video/console/font_8x8.o
+  CC      drivers/video/cfbcopyarea.o
+  CC      drivers/video/cfbimgblt.o
+  LD      drivers/video/broadcom/built-in.o
+  CC      drivers/video/console/font_8x16.o
+  CC      drivers/video/console/softcursor.o
+  LD      drivers/video/fb.o
+  LD      drivers/video/console/font.o
+  LD      drivers/video/console/built-in.o
+  LD      drivers/video/built-in.o
+  LD      drivers/built-in.o
+  LD      vmlinux.o
+  MODPOST vmlinux.o
+WARNING: modpost: Found 3 section mismatch(es).
+To see full details build your kernel with:
+'make CONFIG_DEBUG_SECTION_MISMATCH=y'
+  GEN     .version
+  CC      init/main.o
+  CHK     include/generated/compile.h
+  CC      init/do_mounts.o
+  CC      init/do_mounts_initrd.o
+  UPD     include/generated/compile.h
+  CC      init/initramfs.o
+  CC      init/calibrate.o
+  CC      init/version.o
+  LD      init/mounts.o
+  LD      init/built-in.o
+  LD      .tmp_vmlinux1
+  KSYM    .tmp_kallsyms1.S
+  AS      .tmp_kallsyms1.o
+  LD      .tmp_vmlinux2
+  KSYM    .tmp_kallsyms2.S
+  AS      .tmp_kallsyms2.o
+  LD      vmlinux
+  SYSMAP  System.map
+  SYSMAP  .tmp_System.map
+  OBJCOPY arch/arm/boot/Image
+  Kernel: arch/arm/boot/Image is ready
+  AS      arch/arm/boot/compressed/head.o
+  GZIP    arch/arm/boot/compressed/piggy.gzip
+  CC      arch/arm/boot/compressed/misc.o
+  CC      arch/arm/boot/compressed/decompress.o
+/home/runner/work/kyleve-linux/kyleve-linux/kernel/arch/arm/boot/compressed/head.S: Assembler messages:
+/home/runner/work/kyleve-linux/kyleve-linux/kernel/arch/arm/boot/compressed/head.S:527: Warning: (null)
+/home/runner/work/kyleve-linux/kyleve-linux/kernel/arch/arm/boot/compressed/head.S:625: Warning: (null)
+/home/runner/work/kyleve-linux/kyleve-linux/kernel/arch/arm/boot/compressed/head.S:707: Warning: (null)
+/home/runner/work/kyleve-linux/kyleve-linux/kernel/arch/arm/boot/compressed/head.S:723: Warning: (null)
+/home/runner/work/kyleve-linux/kyleve-linux/kernel/arch/arm/boot/compressed/head.S:727: Warning: (null)
+/home/runner/work/kyleve-linux/kyleve-linux/kernel/arch/arm/boot/compressed/head.S:735: Warning: (null)
+/home/runner/work/kyleve-linux/kyleve-linux/kernel/arch/arm/boot/compressed/head.S:1001: Warning: (null)
+/home/runner/work/kyleve-linux/kyleve-linux/kernel/arch/arm/boot/compressed/head.S:1040: Warning: (null)
+/home/runner/work/kyleve-linux/kyleve-linux/kernel/arch/arm/boot/compressed/head.S:1041: Warning: (null)
+/home/runner/work/kyleve-linux/kyleve-linux/kernel/arch/arm/boot/compressed/head.S:1086: Warning: (null)
+/home/runner/work/kyleve-linux/kyleve-linux/kernel/arch/arm/boot/compressed/head.S:1093: Warning: (null)
+/home/runner/work/kyleve-linux/kyleve-linux/kernel/arch/arm/boot/compressed/head.S:1101: Warning: (null)
+/home/runner/work/kyleve-linux/kyleve-linux/kernel/arch/arm/boot/compressed/head.S:1112: Warning: (null)
+/home/runner/work/kyleve-linux/kyleve-linux/kernel/arch/arm/boot/compressed/head.S:1126: Warning: (null)
+/home/runner/work/kyleve-linux/kyleve-linux/kernel/arch/arm/boot/compressed/head.S:1158: Warning: (null)
+/home/runner/work/kyleve-linux/kyleve-linux/kernel/arch/arm/boot/compressed/head.S:1160: Warning: (null)
+/home/runner/work/kyleve-linux/kyleve-linux/kernel/arch/arm/boot/compressed/head.S:1161: Warning: (null)
+/home/runner/work/kyleve-linux/kyleve-linux/kernel/arch/arm/boot/compressed/head.S:1168: Warning: (null)
+/home/runner/work/kyleve-linux/kyleve-linux/kernel/arch/arm/boot/compressed/head.S:1200: Warning: (null)
+  CC      arch/arm/boot/compressed/string.o
+  SHIPPED arch/arm/boot/compressed/lib1funcs.S
+  SHIPPED arch/arm/boot/compressed/longlong.h
+  SHIPPED arch/arm/boot/compressed/ashldi3.S
+  AS      arch/arm/boot/compressed/lib1funcs.o
+  SHIPPED arch/arm/boot/compressed/divdi3.c
+  AS      arch/arm/boot/compressed/ashldi3.o
+  CC      arch/arm/boot/compressed/divdi3.o
+  AS      arch/arm/boot/compressed/piggy.gzip.o
+  LD      arch/arm/boot/compressed/vmlinux
+  OBJCOPY arch/arm/boot/zImage
+  Kernel: arch/arm/boot/zImage is ready
++ ls -la /home/runner/work/kyleve-linux/kyleve-linux/out/arch/arm/boot/zImage
+-rwxr-xr-x 1 runner runner 4960472 Dec 12 11:03 /home/runner/work/kyleve-linux/kyleve-linux/out/arch/arm/boot/zImage
++ cp /home/runner/work/kyleve-linux/kyleve-linux/out/arch/arm/boot/zImage /home/runner/work/kyleve-linux/kyleve-linux/zImage
++ md5sum /home/runner/work/kyleve-linux/kyleve-linux/zImage
+a5a454a820815cbc4cfe3bdb733bde5f  /home/runner/work/kyleve-linux/kyleve-linux/zImage

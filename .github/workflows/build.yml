@@ -17,17 +17,21 @@ jobs:
 
       - name: host deps
         run: |
+          set -x
           sudo apt-get update -qq
           sudo apt-get install -y -qq bc bzip2 make gzip xz-utils python3
 
       - name: toolchain linaro 4.9
         run: |
-          wget -q https://releases.linaro.org/components/toolchain/binaries/4.9-2017.01/arm-linux-gnueabihf/gcc-linaro-4.9.4-2017.01-x86_64_arm-linux-gnueabihf.tar.xz
-          tar -xf gcc-linaro-4.9.4-2017.01-x86_64_arm-linux-gnueabihf.tar.xz
+          set -x
+          curl -fL -o tc.tar.xz https://releases.linaro.org/components/toolchain/binaries/4.9-2017.01/arm-linux-gnueabihf/gcc-linaro-4.9.4-2017.01-x86_64_arm-linux-gnueabihf.tar.xz
+          tar -xf tc.tar.xz
           ./gcc-linaro-4.9.4-2017.01-x86_64_arm-linux-gnueabihf/bin/arm-linux-gnueabihf-gcc --version | head -1
 
       - name: clone kernel
-        run: git clone --depth 1 https://github.com/SiniTurk/android_kernel_samsung_kylevexx.git k
+        run: |
+          set -x
+          git clone --depth 1 https://github.com/SiniTurk/android_kernel_samsung_kylevexx.git k
 
       - name: enable VT in defconfig
         run: python3 scripts/enable_vt.py k/arch/arm/configs/bcm21664_hawaii_ss_kyleve_rev00_defconfig
@@ -37,16 +41,29 @@ jobs:
           cd k
           export ARCH=arm
           export CROSS_COMPILE=$GITHUB_WORKSPACE/gcc-linaro-4.9.4-2017.01-x86_64_arm-linux-gnueabihf/bin/arm-linux-gnueabihf-
-          make bcm21664_hawaii_ss_kyleve_rev00_defconfig
-          echo "--- .config 关键项 ---"
-          grep -E '^CONFIG_(VT|VT_CONSOLE|HW_CONSOLE|FRAMEBUFFER_CONSOLE|FONT_8X16|DUMMY_CONSOLE)=' .config || true
           set +e
+          make bcm21664_hawaii_ss_kyleve_rev00_defconfig > "$GITHUB_WORKSPACE/deflog.txt" 2>&1
+          echo "defconfig_exit=$?"
+          grep -E '^CONFIG_(VT|VT_CONSOLE|HW_CONSOLE|FRAMEBUFFER_CONSOLE|FONT_8X16|DUMMY_CONSOLE)=' .config || true
           make zImage -j"$(nproc)" > "$GITHUB_WORKSPACE/build.log" 2>&1
           echo "make_exit=$?"
           set -e
-          echo "--- tail ---"
-          tail -60 "$GITHUB_WORKSPACE/build.log"
+          tail -40 "$GITHUB_WORKSPACE/build.log" || true
           ls -la arch/arm/boot/zImage || true
+
+      - name: dump logs into repo
+        if: always()
+        run: |
+          mkdir -p logs
+          (tail -500 build.log 2>/dev/null || echo "NO build.log") > logs/build.log
+          (tail -100 deflog.txt 2>/dev/null || true) > logs/defconfig.log
+          (cp k/.config logs/config.txt 2>/dev/null || true)
+          echo "run=${{ github.run_number }}" > logs/last-run.txt
+          git config user.name "ci"
+          git config user.email "ci@local"
+          git add -f logs
+          git commit -m "ci log [skip ci]" || echo "nothing to commit"
+          git push || echo "push failed"
 
       - name: publish artifacts
         if: always()

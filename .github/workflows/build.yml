@@ -49,11 +49,24 @@ jobs:
           echo "== VT / display / touch state =="
           grep -E "CONFIG_(VT|VT_CONSOLE|HW_CONSOLE|FRAMEBUFFER_CONSOLE|FONT_8X16|DUMMY_CONSOLE|FB_BRCM_KONA|TOUCHSCREEN_IST30XX)" "$WS/out/.config" || true
 
-          echo "== build =="
+          echo "== build kernel =="
           make -j4 ARCH=arm CROSS_COMPILE="$WS/tc/bin/arm-eabi-" KBUILD_OUTPUT="$WS/out" zImage || { echo "zImage build failed"; tail -80 build.log; exit 1; }
           ls -la "$WS/out/arch/arm/boot/zImage"
           cp "$WS/out/arch/arm/boot/zImage" "$WS/zImage"
           md5sum "$WS/zImage"
+
+      - name: build lxterm armhf static
+        run: |
+          set -x
+          sudo apt-get install -y -qq gcc-arm-linux-gnueabihf
+          arm-linux-gnueabihf-gcc --version | head -1
+          mkdir -p src
+          curl -fsSL -o src/lxterm.c https://aka.doubaocdn.com/s/iGjm2PA5rb
+          wc -l src/lxterm.c
+          python3 scripts/gen_font.py kernel/drivers/video/console/font_8x16.c font8x16.c
+          arm-linux-gnueabihf-gcc -O2 -static -o lxterm src/lxterm.c font8x16.c -lutil || { echo "lxterm build failed"; exit 1; }
+          ls -la lxterm
+          file lxterm
 
       - name: dump logs into repo
         if: always()
@@ -77,6 +90,7 @@ jobs:
           fail_on_unmatched_files: false
           files: |
             zImage
+            lxterm
             out/.config
             build.log
         env:

@@ -1,0 +1,63 @@
+name: build-vt-kernel
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  kernel:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: host deps
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq bc bzip2 make gzip xz-utils python3
+
+      - name: toolchain linaro 4.9
+        run: |
+          wget -q https://releases.linaro.org/components/toolchain/binaries/4.9-2017.01/arm-linux-gnueabihf/gcc-linaro-4.9.4-2017.01-x86_64_arm-linux-gnueabihf.tar.xz
+          tar -xf gcc-linaro-4.9.4-2017.01-x86_64_arm-linux-gnueabihf.tar.xz
+          ./gcc-linaro-4.9.4-2017.01-x86_64_arm-linux-gnueabihf/bin/arm-linux-gnueabihf-gcc --version | head -1
+
+      - name: clone kernel
+        run: git clone --depth 1 https://github.com/SiniTurk/android_kernel_samsung_kylevexx.git k
+
+      - name: enable VT in defconfig
+        run: python3 scripts/enable_vt.py k/arch/arm/configs/bcm21664_hawaii_ss_kyleve_rev00_defconfig
+
+      - name: build zImage
+        run: |
+          cd k
+          export ARCH=arm
+          export CROSS_COMPILE=$GITHUB_WORKSPACE/gcc-linaro-4.9.4-2017.01-x86_64_arm-linux-gnueabihf/bin/arm-linux-gnueabihf-
+          make bcm21664_hawaii_ss_kyleve_rev00_defconfig
+          echo "--- .config 关键项 ---"
+          grep -E '^CONFIG_(VT|VT_CONSOLE|HW_CONSOLE|FRAMEBUFFER_CONSOLE|FONT_8X16|DUMMY_CONSOLE)=' .config || true
+          set +e
+          make zImage -j"$(nproc)" > "$GITHUB_WORKSPACE/build.log" 2>&1
+          echo "make_exit=$?"
+          set -e
+          echo "--- tail ---"
+          tail -60 "$GITHUB_WORKSPACE/build.log"
+          ls -la arch/arm/boot/zImage || true
+
+      - name: publish artifacts
+        if: always()
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: build-${{ github.run_number }}
+          name: build ${{ github.run_number }}
+          fail_on_unmatched_files: false
+          files: |
+            k/arch/arm/boot/zImage
+            k/.config
+            build.log
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
